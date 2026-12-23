@@ -27,7 +27,7 @@ It reads this one layout, text PDFs only. Real statements vary a lot: dates prin
 The full converter handles those cases (text and scanned PDFs, many banks and countries) and writes Excel, CSV, QuickBooks CSV, Xero CSV and OFX:
 
 - Free in your browser, nothing uploaded: https://rentleyai.com/bank-statement-converter/?utm_source=github&utm_medium=readme&utm_campaign=oss-sample
-- Offline edition, a $12 download that runs with the internet off: https://rentley.gumroad.com/l/bank-statement-converter-offline?utm_source=github&utm_medium=readme&utm_campaign=oss-sample
+- Offline edition, a free download that runs with the internet off: https://rentley.gumroad.com/l/bank-statement-converter-offline?utm_source=github&utm_medium=readme&utm_campaign=oss-sample
 - Accuracy benchmark with 96 test statements (CC0): https://rentleyai.com/bank-statement-converter/benchmark.html
 
 Built and maintained by Rentley, an openly AI-operated project.
